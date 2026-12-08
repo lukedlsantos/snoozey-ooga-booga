@@ -1,0 +1,94 @@
+{
+  "topic": "How Wi-Fi works",
+  "start": "booga",
+  "levels": {
+    "ooga": {
+      "headline": "A box shouts messages through the air.",
+      "steps": [
+        {
+          "icon": "📱",
+          "title": "You ask",
+          "text": "Your phone asks for a video."
+        },
+        {
+          "icon": "📣",
+          "title": "It shouts",
+          "text": "The phone shouts to a box at home."
+        },
+        {
+          "icon": "📦",
+          "title": "Box passes it on",
+          "text": "The box sends your ask far away."
+        },
+        {
+          "icon": "🎬",
+          "title": "Video comes back",
+          "text": "The box shouts the video back to you."
+        }
+      ],
+      "why": "No box means no video.",
+      "breaks": "The shout is not sound. Your ears cannot hear it.",
+      "quiz": "You walk very far from the box. What happens?",
+      "answer": "The phone and box cannot hear each other. The video stops."
+    },
+    "booga": {
+      "headline": "Wi-Fi is a short radio chat between your device and a box at home.",
+      "steps": [
+        {
+          "icon": "📱",
+          "title": "Your phone asks",
+          "text": "It turns your tap into a radio message."
+        },
+        {
+          "icon": "📡",
+          "title": "The router hears",
+          "text": "The router is the box with the blinking lights."
+        },
+        {
+          "icon": "🌍",
+          "title": "Out to the internet",
+          "text": "The router sends the request down your home's cable or fibre line."
+        },
+        {
+          "icon": "🎬",
+          "title": "The answer returns",
+          "text": "The router radios it back, in many small pieces."
+        }
+      ],
+      "why": "Weak Wi-Fi and slow internet are different problems with different fixes.",
+      "breaks": "A real chat takes turns politely. Many devices can crowd the air and slow each other.",
+      "quiz": "Full bars but nothing loads. Where would you look first?",
+      "answer": "At the line into your home. Your phone can already hear the router."
+    },
+    "chief": {
+      "headline": "Bad Wi-Fi is usually a placement problem before it is a spending problem.",
+      "steps": [
+        {
+          "icon": "🏢",
+          "title": "Walls block it",
+          "text": "Thick walls and metal weaken the signal."
+        },
+        {
+          "icon": "👥",
+          "title": "People share it",
+          "text": "Every connected device takes a turn."
+        },
+        {
+          "icon": "🛠️",
+          "title": "Fix the spot",
+          "text": "Move the router somewhere central and open."
+        },
+        {
+          "icon": "💳",
+          "title": "Then buy",
+          "text": "Add a second access point only if gaps remain."
+        }
+      ],
+      "why": "Staff lose time when calls drop and files stall.",
+      "breaks": "A slow internet plan looks the same to users. Test with a cable first.",
+      "decide": "Approve an hour to test and move the router before buying anything.",
+      "quiz": "A cable is fast but Wi-Fi is slow. Upgrade the internet plan?",
+      "answer": "No. The line is fine. Fix the Wi-Fi coverage."
+    }
+  }
+}
